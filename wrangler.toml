@@ -1,0 +1,8 @@
+[[durable_objects.bindings]]
+name = "CHESS_ROOM"
+class_name = "ChessRoom"
+script_name = "chess-pages"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["ChessRoom"]
